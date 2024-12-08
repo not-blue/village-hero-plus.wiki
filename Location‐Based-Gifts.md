@@ -152,7 +152,7 @@ _Last updated Dec. 7, 2024._
 - Peony
 - Birch sapling
 
-</summary>
+</details>
 
 ### Cherry
 <details>
