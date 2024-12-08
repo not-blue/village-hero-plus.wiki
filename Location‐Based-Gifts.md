@@ -337,16 +337,16 @@ _Last updated Dec. 7, 2024._
 | Umbrella jungle | Better End |
 | Ice starfield | Better End |
 
-</summary>
-<summary>
-<details>Baby villager</details>
+</details>
+<details>
+<summary>Baby villager</summary>
 
 - Chorus flower
 - Chorus fruit
 
-</summary>
-<summary>
-<details> Unemployed villager</details>
+</details>
+<details>
+<summary> Unemployed villager</summary>
 
 - Popped chorus fruit
 - End rod
@@ -354,4 +354,4 @@ _Last updated Dec. 7, 2024._
 - End stone
 - Purpur block
 
-</summary>
+</details>
