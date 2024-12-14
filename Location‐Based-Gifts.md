@@ -6,6 +6,7 @@ _Last updated Dec. 14, 2024._
 
 | Biome | Source |
 |---|---|
+| #is_badlands | vanilla Minecraft |
 | Badlands | vanilla Minecraft |
 | Wooded badlands | vanilla Minecraft |
 | Eroded badlands | vanilla Minecraft |
@@ -65,6 +66,7 @@ _Last updated Dec. 14, 2024._
 
 | Biome | Source |
 |---|---|
+| #is_beach | vanilla Minecraft | 
 | Beach | vanilla Minecraft |
 | Stony shore | vanilla Minecraft |
 | Snowy beach | vanilla Minecraft |
@@ -247,6 +249,7 @@ _Last updated Dec. 14, 2024._
 
 | Biome | Source |
 |---|---|
+| #village_desert | vanilla Minecraft |
 | Desert | vanilla Minecraft |
 | Dryland | Biomes O' Plenty |
 | Lush desert | Biomes O' Plenty |
@@ -308,6 +311,7 @@ _Last updated Dec. 14, 2024._
 
 | Biome | Source |
 |---|---|
+| #is_end | vanilla Minecraft |
 | End highlands | vanilla Minecraft |
 | End barrens | vanilla Minecraft |
 | End midlands | vanilla Minecraft |
@@ -601,7 +605,7 @@ _Last updated Dec. 14, 2024._
 ### Mushroom
 
 <details>
-<summary>Included biome(s)
+<summary>Included biome(s)</summary>
 
 | Biome | Source |
 |---|--|
@@ -724,4 +728,121 @@ _Last updated Dec. 14, 2024._
 
 </details>
 
-###
+### Pale garden (1.21.4+ only)
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| Pale garden | vanilla Minecraft |
+| Pale bog | Oh the Biomes We've Gone |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Open eyeblossom
+- Closed eyeblossom
+- Apple
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Pale hanging moss
+- Pale moss block
+- Pale oak sapling
+- Resin clump
+
+</details>
+
+### Plains
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| #village_plains | vanilla Minecraft |
+| Plains | vanilla Minecraft |
+| Meadow | vanilla Minecraft |
+| Sunflower plains | vanilla Minecraft |
+| Grassland | Biomes O Plenty |
+| Mediterranean forest | Biomes O Plenty |
+| Prairie | Biomes O Plenty |
+| Origin valley | Biomes O Plenty |
+| Shrubland | Biomes O Plenty |
+| Clover patch | Biomes O Plenty |
+| Field | Biomes O Plenty |
+| Highland | Biomes O Plenty |
+| Alpha islands | Terralith |
+| Blooming plateau | Terralith |
+| Temperate highlands | Terralith |
+| Brushland | Terralith |
+| Highlands | Terralith |
+| Steppe | Terralith |
+| Alpine highlands | Terralith |
+| Shrubland | Terralith |
+| Autumnal plains | William Wyther's Expanded Ecosphere |
+| Cool plains | William Wyther's Expanded Ecosphere |
+| Cold plains | William Wyther's Expanded Ecosphere |
+| Highland plains | William Wyther's Expanded Ecosphere |
+| Highlands | William Wyther's Expanded Ecosphere |
+| Harvest fields | William Wyther's Expanded Ecosphere |
+| Subtropical grassland | William Wyther's Expanded Ecosphere |
+| Jade highlands | William Wyther's Expanded Ecosphere |
+| Temperate island | William Wyther's Expanded Ecosphere |
+| Mediterranean island | William Wyther's Expanded Ecosphere |
+| Flower fields | JermsyBoy's World Overhaul |
+| Highland fields | Regions Unexplored |
+| Alpha grove | Regions Unexplored |
+| Barley fields | Regions Unexplored |
+| Flower field | Regions Unexplored |
+| Pumpkin fields | Regions Unexplored |
+| Meadow | Regions Unexplored |
+| Autumnal fields | Regions Unexplored |
+| Swamp plains | Sensible Biomes |
+| Shrubland | Sensible Biomes |
+| Prairie | Oh the Biomes We've Gone |
+| Allium fields | Oh the Biomes We've Gone |
+| Alpine meadow | Tectonic |
+| Cold plains | Tectonic |
+| Grasslands | Tectonic |
+| Grasslands | Traverse |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Orange tulip
+- Pink tulip
+- Red tulip
+- White tulip
+- Azure bluet
+- Oxeye daisy
+- Cornflower
+- Wheat seeds
+- Apple
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Oak sapling
+- Sunflower
+- Grass block
+
+</details>
+
+### Pumpkin
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source | 
+|--|--|
+
+
+</details>
+
