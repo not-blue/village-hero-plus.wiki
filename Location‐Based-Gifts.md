@@ -1,4 +1,4 @@
-_Last updated Dec. 7, 2024._
+_Last updated Dec. 14, 2024._
 ### Badlands
 
 <details>
@@ -451,6 +451,7 @@ _Last updated Dec. 7, 2024._
 
 | Biome | Source |
 |---|---|
+| #is_jungle | vanilla Minecraft |
 | Sparse jungle | vanilla Minecraft |
 | Jungle | vanilla Minecraft |
 | Bamboo jungle | vanilla Minecraft |
@@ -526,3 +527,201 @@ _Last updated Dec. 7, 2024._
 
 </details>
 
+### Lush cave
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Lush caves | vanilla Minecraft |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Glow berries
+- Small dripleaf
+- Clay ball
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Azalea
+- Small dripleaf
+- Flowering azalea
+- Flowering azalea leaves
+- Rooted dirt
+- Clay
+- Moss block
+- Spore blossom
+- Tropical fish
+
+</details>
+
+### Mangrove
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Mangrove swamp | vanilla Minecraft |
+| Tangled forest | William Wythers' Expanded Ecosphere |
+| Coastal mangroves | William Wythers' Expanded Ecosphere |
+| Bamboo swamp | William Wythers' Expanded Ecosphere |
+| Bayou | William Wythers' Expanded Ecosphere |
+| Berry bog | William Wythers' Expanded Ecosphere |
+| Dripleaf swamp | William Wythers' Expanded Ecosphere |
+| Autumnal swamp | William Wythers' Expanded Ecosphere |
+| Mangrove jungle | Sensible Biomes |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Dead bush
+- Slime ball
+- Lily pad
+- Bucket of tadpole
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Mangrove propagule
+- Slime block
+- Mud
+- Packed mud
+- Vine
+
+</details>
+
+### Mushroom
+
+<details>
+<summary>Included biome(s)
+
+| Biome | Source |
+|---|--|
+| Mushroom fields | vanilla Minecraft |
+| Fungal caves | Terralith |
+| Mirage isles | Terralith |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Red mushroom
+- Brown mushroom
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Brown mushroom block
+- Red mushroom block
+- Mushroom stem
+- Mycelium
+
+</details>
+
+### Nether
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| #is_nether | vanilla Minecraft |
+| Nether wastes | vanilla Minecraft | 
+| Crimson forest | vanilla Minecraft | 
+| Warped forest | vanilla Minecraft | 
+| Soul sand valley | vanilla Minecraft | 
+| Basalt deltas | vanilla Minecraft | 
+| Savanna basaltic incursion | William Wythers' Expanded Ecosphere |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Red mushroom
+- Brown mushroom
+- Warped fungus
+- Crimson fungus
+- Crimson roots
+- Weeping vines
+- Warped roots
+- Twisting vines
+- Nether sprouts
+- Gold nugget
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Basalt
+- Netherrack
+- Soul sand
+- Soul soil
+- Crimson nylium
+- Warped nylium
+- Shroomlight
+
+</details>
+
+### Ocean
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| #is_ocean | vanilla Minecraft |
+| #has_shipwreck | vanilla Minecraft |
+| Cold ocean | vanilla Minecraft |
+| Deep cold ocean | vanilla Minecraft |
+| Warm ocean | vanilla Minecraft |
+| Lukewarm ocean | vanilla Minecraft |
+| Deep lukewarm ocean | vanilla Minecraft |
+| Ocean | vanilla Minecraft |
+| Deep ocean | vanilla Minecraft |
+| Lagoon | Tectonic |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Turtle scute
+- Dead tube coral
+- Dead tube coral fan
+- Dead brain coral
+- Dead brain coral fan
+- Dead bubble coral
+- Dead bubble coral fan
+- Dead fire coral
+- Dead fire coral fan
+- Dead horn coral
+- Dead horn coral fan
+- Kelp
+- Prismarine shard
+- Prismarine crystal
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Turtle scute
+- Sand
+- Gravel
+- Cod
+- Salmon
+- Tropical fish
+- Ink sac
+- Prismarine shard
+- Prismarine crystal
+
+</details>
+
+###
