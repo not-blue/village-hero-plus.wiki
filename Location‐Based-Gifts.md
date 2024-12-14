@@ -117,6 +117,8 @@ _Last updated Dec. 7, 2024._
 <details>
 <summary>Included biome(s)</summary>
 
+| Biome | Source |
+|---|---|
 | Birch forest | vanilla Minecraft |
 | Old growth birch forest | vanilla Minecraft |
 | Birch taiga | Terralith |
@@ -355,3 +357,172 @@ _Last updated Dec. 7, 2024._
 - Purpur block
 
 </details>
+
+### Forest (generic)
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| Forest | vanilla Minecraft |
+| Windswept forest | vanilla Minecraft |
+| Flower forest | vanilla Minecraft |
+| Old growth woodland | Biomes O Plenty |
+| Orchard | Biomes O Plenty |
+| Seasonal forest | Biomes O Plenty |
+| Woodland | Biomes O Plenty |
+| Mediterranean forest | Biomes O Plenty |
+| Boreal forest | Biomes O Plenty |
+| Ancient copper beech forest | William Wythers' Expanded Ecosphere |
+| Ancient emerald beech forest | William Wythers' Expanded Ecosphere |
+| Ancient golden beech forest | William Wythers' Expanded Ecosphere |
+| Autumnal forest | William Wythers' Expanded Ecosphere |
+| Cool forest | William Wythers' Expanded Ecosphere |
+| Ancient moss forest | William Wythers' Expanded Ecosphere |
+| Forest edge | William Wythers' Expanded Ecosphere |
+| Flowering pantanal | William Wythers' Expanded Ecosphere |
+| Spring flower forest | William Wythers' Expanded Ecosphere |
+| Autumnal flower forest | William Wythers' Expanded Ecosphere |
+| Wistman woods | William Wythers' Expanded Ecosphere |
+| Autumnal forest edge | William Wythers' Expanded Ecosphere |
+| Flooded temperate rainforest | William Wythers' Expanded Ecosphere |
+| Autumnal forest | Blooming Biosphere |
+| Oak woodland | Blooming Biosphere |
+| Cypress forest | Terrestria |
+| Dense woodlands | Terrestria |
+| Japanese maple forest | Terrestria |
+| Sparse forest | JermsyBoy's World Overhaul |
+| Deciduous forest | Regions Unexplored |
+| Willow forest | Regions Unexplored |
+| Autumnal maple forest | Regions Unexplored |
+| Seasonal forest | Hybrid Beta |
+| Temperate rainforest | Hybrid Beta |
+| Autumnal forest | Hybrid Beta |
+| Cloud forest | Terralith |
+| Cold woodland | Sensible Biomes |
+| Oak forest | Sensible Biomes |
+| Oak pine forest | Sensible Biomes |
+| Woodland | Sensible Biomes |
+| Forgotten forest | Oh the Biomes We've Gone | 
+| Weeping witch forest | Oh the Biomes We've Gone | 
+| Red oak forest | Oh the Biomes We've Gone | 
+| Orchard | Oh the Biomes We've Gone | 
+| Ebony woods | Oh the Biomes We've Gone | 
+| Autumnal forest | Oh the Biomes We've Gone | 
+| Overgrowth woodlands | Oh the Biomes We've Gone | 
+| Temperate grove | Oh the Biomes We've Gone | 
+| Snowy maple forest | Terralith |
+| Forested highlands | Terralith |
+| Autumn forest | Tectonic |
+| Autumnal woods | Traverse |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Allium
+- Azure bluet
+- Cornflower
+- Dandelion
+- Lily of the valley
+- Oxeye daisy
+- Orange tulip
+- Pink tulip
+- Red tulip
+- White tulip
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Lilac
+- Peony
+- Rose bush
+- Oak sapling
+- Birch sapling
+
+</details>
+
+### Jungle
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Sparse jungle | vanilla Minecraft |
+| Jungle | vanilla Minecraft |
+| Bamboo jungle | vanilla Minecraft |
+| Floodplain | Biomes O Plenty |
+| Fungal jungle | Biomes O Plenty |
+| Rainforest | Biomes O Plenty |
+| Tropics | Biomes O Plenty |
+| Rocky rainforest | Biomes O Plenty |
+| Jungle mountains | Terralith |
+| Rocky jungle | Terralith |
+| Tropical jungle | Terralith |
+| Amethyst rainforest | Terralith |
+| Tropical river | Cliff Under a Tree |
+| Bamboo forest | Regions Unexplored |
+| Eucalyptus forest | Regions Unexplored |
+| Old growth rainforest | Regions Unexplored |
+| Rainforest | Regions Unexplored |
+| Tropics | Regions Unexplored |
+| Sandy jungle | William Wythers' Expanded Ecosphere |
+| Sparse bamboo jungle | William Wythers' Expanded Ecosphere |
+| Sparse eucalyptus jungle | William Wythers' Expanded Ecosphere |
+| Tropical forest | William Wythers' Expanded Ecosphere |
+| Tropical island | William Wythers' Expanded Ecosphere |
+| Eucalyptus deanei forest | William Wythers' Expanded Ecosphere |
+| Eucalyptus jungle | William Wythers' Expanded Ecosphere |
+| Highland tropical rainforest | William Wythers' Expanded Ecosphere |
+| Jungle island | William Wythers' Expanded Ecosphere |
+| Tropical rainforest | William Wythers' Expanded Ecosphere |
+| Flooded rainforest | William Wythers' Expanded Ecosphere |
+| Humid tropical grassland | William Wythers' Expanded Ecosphere |
+| Jacaranda savanna | William Wythers' Expanded Ecosphere |
+| Lapacho plains | William Wythers' Expanded Ecosphere |
+| Subtropical forest | William Wythers' Expanded Ecosphere |
+| Subtropical forest edge | William Wythers' Expanded Ecosphere |
+| Subtropical grassland | William Wythers' Expanded Ecosphere |
+| Tropical grassland | William Wythers' Expanded Ecosphere |
+| Bamboo swamp | Sensible Biomes |
+| Jungle swamp | Sensible Biomes |
+| Jungle woodland | Sensible Biomes |
+| Jungle forest | Sensible Biomes |
+| Mangrove jungle | Sensible Biomes |
+| Pine jungle | Sensible Biomes |
+| Savanna jungle | Sensible Biomes |
+| Rainforest | Blooming Biosphere |
+| Rainforest | JermsyBoy's World Overhaul |
+| Rainforest | Hybrid Beta |
+| Jacaranda jungle | Oh the Biomes We've Gone |
+| Tropical rainforest | Oh the Biomes We've Gone |
+| Enchanted tangle | Oh the Biomes We've Gone |
+
+</details>
+<details>
+<summary>Baby Villager</summary>
+
+- Bamboo
+- Fern
+- Cocoa beans
+- Melon seeds
+- Melon slice
+- Apple
+- Feather (coming soon)
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Bamboo
+- Fern
+- Jungle sapling
+- Oak sapling
+- Melon
+- Feather (coming soon)
+
+</details>
+
