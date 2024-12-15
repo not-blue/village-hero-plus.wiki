@@ -842,7 +842,100 @@ _Last updated Dec. 14, 2024._
 
 | Biome | Source | 
 |--|--|
-
+| Cika woods | Oh the Biomes We've Gone |
+| Pumpkin valley | Oh the Biomes We've Gone |
+| Pumpkin fields | Regions Unexplored |
+| Pumpkin patch | Biomes O Plenty |
+| Pumpkin pastures | Promenade |
 
 </details>
+<details>
+<summary>Baby villager</summary>
+
+- Pumpkin seeds
+- Charcoal
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Pumpkin
+- Jack O Lantern
+- Carved Pumpkin 
+
+</details>
+
+### Savanna
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| #village_savanna | vanilla Minecraft |
+| #is_savanna | vanilla Minecraft |
+| Savanna | vanilla Minecraft |
+| Savanna plateau | vanilla Minecraft |
+| Windswept savanna | vanilla Minecraft |
+| Scrubland | Biomes O Plenty |
+| Shrubland | Biomes O Plenty |
+| Rocky shrubland | Biomes O Plenty |
+| Dryland | Biomes O Plenty |
+| Wooded scrubland | Biomes O Plenty |
+| Arid highlands | Terralith |
+| Ashen savanna | Terralith |
+| Fractured savanna | Terralith |
+| Savanna badlands | Terralith |
+| Savanna slopes | Terralith |
+| Brushland | Terralith |
+| Shrubland | Terralith |
+| Hot shrubland | Terralith |
+| White mesa | Terralith |
+| Dry savanna | William Wyther's Expanded Ecosphere |
+| Flooded savanna | William Wyther's Expanded Ecosphere |
+| Wooded savanna | William Wyther's Expanded Ecosphere |
+| Eucalyptus salubris woodland | William Wyther's Expanded Ecosphere |
+| Eucalyptus woodland | William Wyther's Expanded Ecosphere |
+| Sparse eucalyptus woodland | William Wyther's Expanded Ecosphere |
+| Baobab fields | Project Vibrant Journeys |
+| Baobab savanna | Regions Unexplored |
+| Barley fields | Regions Unexplored |
+| Dry brushland | Regions Unexplored |
+| Steppe | Regions Unexplored |
+| Shrubland | Regions Unexplored | 
+| Chaparral | Blooming Biosphere |
+| Savanna plains | Sensible Biomes |
+| Savanna forest | Sensible Biomes |
+| Savanna jungle | Sensible Biomes |
+| Warm woodland | Sensible Biomes |
+| Araucaria savanna | Oh the Biomes We've Gone |
+| Baobab savanna | Oh the Biomes We've Gone |
+| Firecracker shrubland | Oh the Biomes We've Gone |
+| Ironwood gour | Oh the Biomes We've Gone |
+| Grasslands | Tectonic |
+| Shrubland | JermsyBoy's World Overhaul |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Wheat seeds
+- Armadillo scute
+- Clay ball
+- Wheat
+- Apple
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Acacia sapling
+- Coarse dirt
+- Oak sapling
+- Armadillo scute
+
+</details>
+
+
+
 
