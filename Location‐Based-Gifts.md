@@ -1074,3 +1074,68 @@ _Last updated Dec. 14, 2024._
 
 </details>
 
+### Swamp
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| #swamp_hut | vanilla Minecraft |
+| Swamp | vanilla Minecraft |
+| Bayou | Biomes O Plenty |
+| Wetland | Biomes O Plenty |
+| Highland moor | Biomes O Plenty |
+| Orchid swamp | Terralith |
+| Bog | Cliff Under a Tree |
+| Bayou | Regions Unexplored |
+| Fen | Regions Unexplored |
+| Flooded plains | Regions Unexplored |
+| Giant bayou | Regions Unexplored |
+| Fungal fen | Regions Unexplored |
+| Marsh | Blooming Biosphere |
+| Cypress swamplands | Oh the Biomes We've Gone |
+| Ancient mossy swamp | William Wyther's Expanded Ecosphere |
+| Ancient oak swamp | William Wyther's Expanded Ecosphere |
+| Marsh | William Wyther's Expanded Ecosphere |
+| Waterlily swamp | William Wyther's Expanded Ecosphere |
+| Dripleaf swamp | William Wyther's Expanded Ecosphere |
+| Pantanal | William Wyther's Expanded Ecosphere |
+| Flowering pantanal | William Wyther's Expanded Ecosphere |
+| Bamboo swamp | Sensible Biomes |
+| Birch swamp | Sensible Biomes |
+| Cold swamp | Sensible Biomes |
+| Desert swamp | Sensible Biomes |
+| Jungle swamp | Sensible Biomes |
+| Pine swamp | Sensible Biomes |
+| Swamp plains | Sensible Biomes |
+| Taiga swamp | Sensible Biomes |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Lily pad
+- Clay ball
+- Apple
+- Blue orchid
+- Dead bush
+- Red mushroom
+- Brown mushroom
+- Slime ball
+- Bucket of tadpole (coming soon)
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Clay
+- Mud
+- Vine
+- Oak sapling
+- Packed mud
+- Slime block
+
+</details>
+
+
