@@ -936,6 +936,141 @@ _Last updated Dec. 14, 2024._
 
 </details>
 
+### Sky (from Katters Structures)
 
+<details>
+<summary>Included biome(s)</summary>
 
+| Biome | Source |
+|--|--|
+| Stony peaks | vanilla Minecraft |
+| Frozen peaks | vanilla Minecraft |
+| Jagged peaks | vanilla Minecraft |
+| Emerald peaks | Terralith |
+| Volcanic peaks | Terralith |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Prismarine shard
+- Quartz
+- Gold nugget
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Dark prismarine
+- Quartz block
+
+</details>
+
+### Snowy
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| #village_snowy | vanilla Minecraft |
+| #spawns_snow_foxes | vanilla Minecraft |
+| #igloo | vanilla Minecraft |
+| Snowy plains | vanilla Minecraft |
+| Ice spikes | vanilla Minecraft |
+| Frozen ocean | vanilla Minecraft |
+| Snowy taiga | vanilla Minecraft |
+| Frozen river | vanilla Minecraft |
+| Snowy beach | vanilla Minecraft |
+| Frozen peaks | vanilla Minecraft |
+| Jagged peaks | vanilla Minecraft |
+| Snowy slopes | vanilla Minecraft |
+| Grove | vanilla Minecraft |
+| Glacial chasm | Terralith |
+| Forested highlands | Terralith |
+| Shield | Terralith |
+| Shield clearing | Terralith |
+| Ice marsh | Terralith |
+| Siberian grove | Terralith |
+| Siberian taiga | Terralith |
+| Snowy badlands | Terralith |
+| Snowy maple forest | Terralith |
+| Snowy shield | Terralith |
+| Wintry forest | Terralith |
+| Wintry lowlands | Terralith |
+| Alpine grove | Terralith |
+| Frozen cliffs | Terralith |
+| Cold shrubland | Terralith |
+| Emerald peaks | Terralith |
+| Rocky shrubland | Terralith |
+| Skylands winter | Terralith |
+| Snowy cherry grove | Terralith |
+| Scarlet mountains | Terralith |
+| Cold desert | Biomes O Plenty |
+| Snowy fir clearing | Biomes O Plenty |
+| Snowy maple woods | Biomes O Plenty |
+| Snowy coniferous forest | Biomes O Plenty |
+| Muskeg | Biomes O Plenty |
+| Rainbow hills | Biomes O Plenty |
+| Tundra | Cliff Under a Tree |
+| Glacier valley | Cliff Under a Tree |
+| Snowy old growth taiga | Cliff Under a Tree |
+| Glacier cliff | Cliff Under a Tree |
+| Snowy diorite shore | Cliff Under a Tree |
+| Frozen caves | Cliff Under a Tree |
+| Snowy bog | William Wyther's Expanded Ecosphere |
+| Snowy tundra | William Wyther's Expanded Ecosphere |
+| Ice cap | William Wyther's Expanded Ecosphere |
+| Snowy fen | William Wyther's Expanded Ecosphere |
+| Snowy thermal taiga | William Wyther's Expanded Ecosphere |
+| Deep snowy taiga | William Wyther's Expanded Ecosphere |
+| Ice cap | William Wyther's Expanded Ecosphere |
+| Berry bog | William Wyther's Expanded Ecosphere |
+| Crimson tundra | William Wyther's Expanded Ecosphere |
+| Frigid island | William Wyther's Expanded Ecosphere |
+| Frozen island | William Wyther's Expanded Ecosphere |
+| Tundra | William Wyther's Expanded Ecosphere |
+| Snowy boreal forest | Project Vibrant Journeys |
+| Snowy redwoods | Project Vibrant Journeys |
+| Cold boreal forest | Regions Unexplored |
+| Cold forest | Regions Unexplored |
+| Cold deciduous forest | Regions Unexplored |
+| Frozen forest | Regions Unexplored |
+| Frozen tundra | Regions Unexplored |
+| Icy desert | Regions Unexplored |
+| Icy heights | Regions Unexplored |
+| Spires | Regions Unexplored |
+| Temperate grove | Regions Unexplored |
+| Tundra | JermsyBoy's World Overhaul |
+| Snowy cherry grove | Blooming Biosphere |
+| Snowy woodland | Sensible Biomes |
+| Cold plains | Sensible Biomes |
+| Cold shrubland | Sensible Biomes |
+| Eroded borealis | Oh the Biomes We've Gone |
+| Frosted taiga | Oh the Biomes We've Gone |
+| Frosted coniferous forest | Oh the Biomes We've Gone |
+| Howling peaks | Oh the Biomes We've Gone |
+| Shattered glacier | Oh the Biomes We've Gone |
+| Old growth snowy taiga | Tectonic |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Snowball
+- Beetroot
+- Beetroot seeds
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Snow block
+- Blue ice
+- Packed ice
+- Ice
+- Spruce sapling
+- Bucket of powdered snow
+
+</details>
 
