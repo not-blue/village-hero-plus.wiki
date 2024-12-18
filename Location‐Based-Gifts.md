@@ -1138,4 +1138,133 @@ _Last updated Dec. 14, 2024._
 
 </details>
 
+### Taiga
 
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|--|--|
+| #village_taiga | vanilla Minecraft |
+| #is_taiga | vanilla Minecraft |
+| Taiga | vanilla Minecraft |
+| Old growth spruce taiga | vanilla Minecraft |
+| Snowy taiga | vanilla Minecraft |
+| Old growth pine taiga | vanilla Minecraft |
+| Siberian taiga | Terralith |
+| Alpine grove | Terralith |
+| Alpine highlands | Terralith |
+| Valley clearing | Terralith |
+| Lush valley | Terralith |
+| Rocky shrubland | Terralith |
+| Siberian grove | Terralith |
+| Snowy maple forest | Terralith |
+| Snowy shield | Terralith |
+| Shield | Terralith |
+| Wintry forest | Terralith |
+| Wintry lowlands | Terralith |
+| Cloud forest | Terralith |
+| Forested highlands | Terralith |
+| Lavender forest | Terralith |
+| Lavender valley | Terralith |
+| Moonlight grove | Terralith |
+| Moonlight valley | Terralith |
+| Shrubland | Terralith |
+| Jade cliffs | Biomes O Plenty |
+| Mediterranean taiga | Biomes O Plenty |
+| Dead forest | Biomes O Plenty |
+| Old growth dead forest | Biomes O Plenty |
+| Bog | Biomes O Plenty |
+| Coniferous forest | Biomes O Plenty |
+| Field | Biomes O Plenty |
+| Fir clearing | Biomes O Plenty |
+| Hot springs | Biomes O Plenty |
+| Ominous woods | Biomes O Plenty |
+| Tundra | Biomes O Plenty |
+| Maple woods | Biomes O Plenty |
+| Snowy coniferous forest | Biomes O Plenty |
+| Snowy fir clearing | Biomes O Plenty |
+| Snowy maple forest | Biomes O Plenty |
+| Tundra | Biomes O Plenty |
+| Redwood forest | Biomes O Plenty |
+| Redwood thicket | Oh the Biomes We've Gone |
+| Autumnal taiga | Oh the Biomes We've Gone |
+| Canadian shield | Oh the Biomes We've Gone |
+| Maple taiga | Oh the Biomes We've Gone |
+| Black forest | Oh the Biomes We've Gone |
+| Dacite ridges | Oh the Biomes We've Gone |
+| Borealis grove | Oh the Biomes We've Gone |
+| Cika woods | Oh the Biomes We've Gone |
+| Aspen boreal | Oh the Biomes We've Gone |
+| Coniferous forest | Oh the Biomes We've Gone |
+| Rose fields | Oh the Biomes We've Gone |
+| Zelkova forest | Oh the Biomes We've Gone |
+| Flooded temperate rainforest | William Wyther's Expanded Ecosphere |
+| Temperate rainforest | William Wyther's Expanded Ecosphere |
+| Temperate rainforest crags | William Wyther's Expanded Ecosphere |
+| Ancient taiga | William Wyther's Expanded Ecosphere |
+| Old growth tiaga crags | William Wyther's Expanded Ecosphere |
+| Old growth taiga swamp | William Wyther's Expanded Ecosphere |
+| Sparse eucalyptus woodland | William Wyther's Expanded Ecosphere |
+| Sparse eucalyptus jungle | William Wyther's Expanded Ecosphere |
+| Red boreal forest | William Wyther's Expanded Ecosphere |
+| Yellow boreal forest | William Wyther's Expanded Ecosphere |
+| Forested highlands | William Wyther's Expanded Ecosphere |
+| Jade highlands | William Wyther's Expanded Ecosphere |
+| Larch taiga | William Wyther's Expanded Ecosphere |
+| Pine barrens | William Wyther's Expanded Ecosphere |
+| Thermal taiga | William Wyther's Expanded Ecosphere |
+| Cold island | William Wyther's Expanded Ecosphere |
+| Maple mountains | William Wyther's Expanded Ecosphere |
+| Old growth snowy taiga | Tectonic |
+| Boreal forest | Regions Unexplored |
+| Golden boreal forest | Regions Unexplored |
+| Old growth boreal forest | Regions Unexplored |
+| Maple forest | Regions Unexplored |
+| Canadian forest | Regions Unexplored |
+| Pine forest | Regions Unexplored |
+| Pine slopes | Regions Unexplored |
+| Temperate grove | Regions Unexplored |
+| Pumpkin fields | Regions Unexplored |
+| Willow forest | Regions Unexplored |
+| Redwoods | Regions Unexplored |
+| Sparse redwoods | Regions Unexplored |
+| Boreal forest | Project Vibrant Journeys |
+| Crystal lakes | Project Vibrant Journeys |
+| Pine swamp | Sensible Biomes |
+| Taiga swamp | Sensible Biomes |
+| Pine forest | Sensible Biomes |
+| Pine jungle | Sensible Biomes |
+| Taiga woodland | Sensible Biomes |
+| Cold woodland | Sensible Biomes |
+| Cold plains | Sensible Biomes |
+| Cold shrubland | Sensible Biomes |
+| Coniferous forest | Traverse |
+| Snowy hemlock forest | Traverse |
+| Hemlock rainforest | Traverse |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Fern
+- Dead bush
+- Sweet berries
+- Brown mushroom
+- Red mushroom
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Podzol
+- Coarse dirt
+- Mossy cobblestone
+- Sweet berries
+- Dead bush
+- Brown mushroom
+- Red mushroom
+- Spruce sapling
+- Large fern
+
+</details>
