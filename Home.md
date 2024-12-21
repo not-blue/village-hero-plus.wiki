@@ -13,6 +13,21 @@ Some notes:
 - In 1.19-1.21.1, baby villagers will give poppies.
 - Nitwits still give seeds.
 
+## Download and installation
+
+Village Hero+ is available as a data pack for all Minecraft versions from 1.19-1.21.4. It is also packaged as a mod for use with Forge, Neoforge, Fabric and Quilt. You can choose your desire version and mod loader on the [official download page on Modrinth](https://modrinth.com/datapack/village-hero-plus/versions).
+
+**Note: Village Hero+ is exclusively available for download via <a href="https://modrinth.com/datapack/village-hero-plus">Modrinth</a>. I cannot vouch for the safety of any version of this data pack downloaded from sites like 9Minecraft**. 
+
+- <a href="https://modrinth.com/datapack/village-hero-plus/versions">Official download for Village Hero+</a>
+- <a href="https://minecraft.wiki/w/Tutorial:Installing_a_data_pack">How to install Minecraft data packs</a>
+- <a href="https://docs.fabricmc.net/players/installing-mods">Mod installation instructions for Fabric</a>
+- <a href="https://apexminecrafthosting.com/how-to-install-mods-on-forge/#installing-mods-manually">Mod installation instructions for Forge</a>
+- <a href="https://www.minecraftmods.com/how-to-install-neoforge-mods/">Mod installation instructions for NeoForge</a>
+- <a href="https://quiltmc.org/en/install/client/">Mod installation instructions for Quilt</a>
+
+To uninstall the data pack, simply delete the .zip file from your world folder. For mods, please follow the instructions provided by your mod loader.
+
 ## Guidelines for gifts
 
 I am always happy to receive suggestions for gifts! Here are the rough guidelines I use to determine whether a gift should be included in the loot table, as well as the chance a player will receive it:
