@@ -1,6 +1,6 @@
 ## About Village Hero+
 
-<img src="https://github.com/not-blue/village-hero-plus/blob/main/pack.png" alt="Village Hero+ pack icon" align="right" width="200" height="200" />Village Hero+ aims to make villagers show their appreciation a bit more when you defeat a raid by updating the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a block of ancient debris, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts! 
+<img src="https://github.com/not-blue/village-hero-plus/blob/main/pack.png" alt="Village Hero+ pack icon" align="right" width="200" height="200" /><a href="https://modrinth.com/datapack/village-hero-plus">Village Hero+</a> aims to make villagers show their appreciation a bit more when you defeat a raid by updating the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a block of ancient debris, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts! 
 
 Some notes: 
 
