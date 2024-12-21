@@ -1,1 +1,1 @@
-<p align="center">[Village Hero+ on Modrinth](https://modrinth.com/datapack/village-hero-plus/versions) | [notblue on Modrinth](https://modrinth.com/user/notblue) | [notblue on Planet Minecraft](https://www.planetminecraft.com/member/notblue/)</p>
+<p align="center"><a href="https://modrinth.com/datapack/village-hero-plus/versions">Village Hero+ on Modrinth</a> | <a href="https://modrinth.com/user/notblue">notblue on Modrinth</a> | <a href="https://www.planetminecraft.com/member/notblue/">notblue on Planet Minecraft</a></p>
