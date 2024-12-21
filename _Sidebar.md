@@ -1,0 +1,3 @@
+- [Village Hero+ on Modrinth](https://modrinth.com/datapack/village-hero-plus/versions)
+- [notblue on Modrinth](https://modrinth.com/user/notblue)
+- [notblue on Planet Minecraft](https://www.planetminecraft.com/member/notblue/)
