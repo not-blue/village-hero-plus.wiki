@@ -1,3 +1,25 @@
+### 1.21.6
+_Last updated July 15, 2025._
+<details>
+<summary>Leatherworker</summary>
+
+| Gift                   | Chance |
+|------------------------|--------|
+| Rabbit hide (4-8)      | 12.50% |
+| Leather (4-8)          | 12.50% |
+| Item frame (4-8)       | 10.00% |
+| Bundle                 | 7.50%  |
+| Enchanted leather armor        | 7.50% each piece |
+| Harness (any color)    | 8%  |
+| Cauldron               | 5.00%  |
+| Saddle                 | 5.00%  |
+| Leather horse armor    | 5.00%  |
+| Phantom membrane (1-4) | 2.00%  |
+| Rabbit foot (1-4)      | 2.00%  |
+| Luck potion            | 0.50%  |
+
+</details>
+
 ### 1.21.2-1.21.4
 _Last updated December 7, 2024._
 <details> 
