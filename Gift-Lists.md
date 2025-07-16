@@ -9,11 +9,11 @@ _Last updated July 15, 2025._
 | Enchanted book      | 41%  |
 | Book (4-8)          | 10%  |
 | Name tag (1-4)      | 10%  |
+| Uncommon music disc  | 16%   |
 | Clock               | 5%   |
 | Book and quill      | 5%   |
 | Disc fragment       | 2.50%   |
-| Uncommon music disc  | 16%   |
-| Rare gift             | 0.5%   |
+| Rare gift            | 0.5%   |
 
 - Enchanted books come in three types: mending book, low-level randomly enchanted book and high-level randomly enchanted book
 - Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Tears, Wait, Ward
