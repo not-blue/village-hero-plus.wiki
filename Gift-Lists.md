@@ -39,6 +39,25 @@ _Last updated July 16, 2025._
 
 </details>
 
+<details> 
+<summary>Cartographer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Empty map (1-4)       | 25%        | 
+| Compass               | 20%        | 
+| Lodestone (1-4)      | 15%        |
+| Item frame (1-4)      | 15%        |  
+| Glow item frame (1-4) | 10%        |  
+| Spyglass              | 5%        |           
+| Surface exploration map      | 2% each (8% total)       |
+| Ancient City map | 1.5% |
+| Recovery compass            | 0.5%       |
+
+- Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
+
+</details>
+
 <details>
 <summary>Librarian</summary>
 
@@ -96,6 +115,25 @@ _Last updated July 15, 2025._
 | Luck potion     | 0.5%       |
 
 - Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
+</details>
+
+<details> 
+<summary>Cartographer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Empty map (1-4)       | 25%        | 
+| Compass               | 20%        | 
+| Lodestone (1-4)      | 15%        |
+| Item frame (1-4)      | 15%        |  
+| Glow item frame (1-4) | 10%        |  
+| Spyglass              | 5%        |           
+| Surface exploration map      | 2% each (8% total)       |
+| Ancient City map | 1.5% |
+| Recovery compass            | 0.5%       |
+
+- Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
 
 </details>
 
@@ -176,6 +214,25 @@ _Last updated July 16, 2025._
 | Luck potion     | 0.5%       |
 
 - Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
+</details>
+
+<details> 
+<summary>Cartographer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Empty map (1-4)       | 25%        | 
+| Compass               | 20%        | 
+| Lodestone (1-4)      | 15%        |
+| Item frame (1-4)      | 15%        |  
+| Glow item frame (1-4) | 10%        |  
+| Spyglass              | 5%        |           
+| Surface exploration map      | 2% each (8% total)       |
+| Ancient City map | 1.5% |
+| Recovery compass            | 0.5%       |
+
+- Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
 
 </details>
 
@@ -265,7 +322,7 @@ The chance of receiving a specific gift changes depending on the biome because s
 | Glow item frame (1-4) | 15%        |  
 | Spyglass              | 5%        |           
 | Lodestone (1-4)      | 5%        |
-| Exploration map      | 2% each        |
+| Surface exploration map      | 2% each        |
 | Ancient City map | 1.5% |
 | Recovery compass            | 0.5%       |
 
