@@ -43,6 +43,26 @@ _Last updated July 15, 2025._
 
 </details>
 
+<detail>
+<summary>Librarian</summary>
+
+| Gift                | Chance  |
+|---------------------|---------|
+| Enchanted book      | 40%  |
+| Book (4-8)          | 11%  |
+| Name tag (1-4)      | 11%  |
+| Uncommon music disc  | 16%   |
+| Clock               | 4.5%   |
+| Book and quill      | 4.5%   |
+| Disc fragment       | 2.50%   |
+| Rare gift            | 0.5%   |
+
+- Enchanted books come in three types: mending book, low-level randomly enchanted book and high-level randomly enchanted book
+- Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Tears, Wait, Ward
+- Rare gift options: Creator, Otherside, Pigstep music discs
+
+</detail>
+
 ### 1.21.2-1.21.4
 _Last updated December 7, 2024._
 <details> 
