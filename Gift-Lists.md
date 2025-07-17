@@ -1,5 +1,5 @@
 ### 1.21.7+
-_Last updated July 15, 2025._
+_Last updated July 16, 2025._
 <details> 
 <summary>Armorer</summary>
 
@@ -13,11 +13,30 @@ _Last updated July 15, 2025._
 | Netherite upgrade smithing template    | 3.75%       |
 | Armor trim (uncommon) | 1.25% each (16.5% total) |
 | Armor trim (rare) |  0.5% each (2% total) |
-| Rare gift       | 0.5%       |
+| Rare gift       | 0.5% total      |
 
 - Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
 - Rare armor trims: Eye, Spire, Vex, Ward
 - Rare gift options: elytra, silence armor trim
+</details>
+
+<details> 
+<summary>Butcher</summary>
+
+| Gift            | Chance     |               
+|-----------------|------------|
+| Cooked meats (4-8)          | 12.5% each type (62.5% total)      |
+| Rabbit stew     | 10%        | 
+| Feathers (4-8) | 10% | 
+| Sweet berries (1-4)  | 5%         |
+| Rabbit hide (1-4)    | 5%         |
+| Bone block (1-4) | 5% |
+| Rabbit foot (1-4) | 2% |
+| Rare gift     | 0.5% total      |
+
+- Cooked meats: steak, chicken, mutton, porkchop, rabbit
+- Rare gifts: luck potion, Lava Chicken music disc
+
 </details>
 
 <details>
@@ -32,7 +51,7 @@ _Last updated July 15, 2025._
 | Book and quill      | 5%   |
 | Disc fragment       | 2.50%   |
 | Uncommon music disc  | 1% each   |
-| Rare gift            | 0.5%   |
+| Rare gift            | 0.5%  total  |
 
 - Enchanted books come in three types: mending book, low-level randomly enchanted book and high-level randomly enchanted book
 - Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Tears, Wait, Ward
@@ -55,11 +74,29 @@ _Last updated July 15, 2025._
 | Netherite upgrade smithing template    | 3.75%       |
 | Armor trim (uncommon) | 1.25% each (16.5% total) |
 | Armor trim (rare) |  0.5% each (2% total) |
-| Rare gift       | 0.5%       |
+| Rare gift       | 0.5% total      |
 
 - Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
 - Rare armor trims: Eye, Spire, Vex, Ward
 - Rare gift options: elytra, silence armor trim
+</details>
+
+<details> 
+<summary>Butcher</summary>
+
+| Gift            | Chance     |               
+|-----------------|------------|
+| Cooked meats (4-8)          | 12.5% each type (62.5% total)      |
+| Rabbit stew     | 10%        | 
+| Feathers (4-8) | 10% | 
+| Sweet berries (1-4)  | 5%         |
+| Rabbit hide (1-4)    | 5%         |
+| Bone block (1-4) | 5% |
+| Rabbit foot (1-4) | 2% |
+| Luck potion     | 0.5%       |
+
+- Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
 </details>
 
 <details>
@@ -124,6 +161,24 @@ _Last updated July 16, 2025._
 - Rare gift options: elytra, silence armor trim
 </details>
 
+<details> 
+<summary>Butcher</summary>
+
+| Gift            | Chance     |               
+|-----------------|------------|
+| Cooked meats (4-8)          | 12.5% each type (62.5% total)      |
+| Rabbit stew     | 10%        | 
+| Feathers (4-8) | 10% | 
+| Sweet berries (1-4)  | 5%         |
+| Rabbit hide (1-4)    | 5%         |
+| Bone block (1-4) | 5% |
+| Rabbit foot (1-4) | 2% |
+| Luck potion     | 0.5%       |
+
+- Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
+</details>
+
 <details>
 <summary>Librarian</summary>
 
@@ -186,12 +241,13 @@ The chance of receiving a specific gift changes depending on the biome because s
 
 | Gift            | Chance     |               
 |-----------------|------------|
-| Cooked meats (4-8)          | 12.5% each type      |
+| Cooked meats (4-8)          | 12.5% each type (62.5% total)      |
 | Rabbit stew     | 10%        | 
 | Feathers (4-8) | 10% | 
-| Sweet berries (1-4)  | 7.5%         |
-| Rabbit hide (1-4)    | 7.5%         |
-| Bone block (1-4) | 2% |
+| Sweet berries (1-4)  | 5%         |
+| Rabbit hide (1-4)    | 5%         |
+| Bone block (1-4) | 5% |
+| Rabbit foot (1-4) | 2% |
 | Luck potion     | 0.5%       |
 
 - Cooked meats: steak, chicken, mutton, porkchop, rabbit
