@@ -1,5 +1,24 @@
 ### 1.21.7+
 _Last updated July 15, 2025._
+<details> 
+<summary>Armorer</summary>
+
+| Gift                | Chance                |               
+|---------------------|-----------------------|
+| Enchanted chainmail armor     | 8.75% each piece (35% total)       | 
+| Block of iron (1-4)            | 8.75%        |           
+| Anvil                          | 7.5%        |
+| Wolf armor       | 6.25%         |
+| Enchanted diamond armor       | 5% each piece (20% total)      |
+| Netherite upgrade smithing template    | 3.75%       |
+| Armor trim (uncommon) | 1.25% each (16.5% total) |
+| Armor trim (rare) |  0.5% each (2% total) |
+| Rare gift       | 0.5%       |
+
+- Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
+- Rare armor trims: Eye, Spire, Vex, Ward
+- Rare gift options: elytra, silence armor trim
+</details>
 
 <details>
 <summary>Librarian</summary>
@@ -9,10 +28,10 @@ _Last updated July 15, 2025._
 | Enchanted book      | 51%  |
 | Book (4-8)          | 10%  |
 | Name tag (1-4)      | 10%  |
-| Uncommon music disc  | 16%   |
 | Clock               | 5%   |
 | Book and quill      | 5%   |
 | Disc fragment       | 2.50%   |
+| Uncommon music disc  | 1% each   |
 | Rare gift            | 0.5%   |
 
 - Enchanted books come in three types: mending book, low-level randomly enchanted book and high-level randomly enchanted book
@@ -23,6 +42,26 @@ _Last updated July 15, 2025._
 
 ### 1.21.6
 _Last updated July 15, 2025._
+<details> 
+<summary>Armorer</summary>
+
+| Gift                | Chance                |               
+|---------------------|-----------------------|
+| Enchanted chainmail armor     | 8.75% each piece (35% total)       | 
+| Block of iron (1-4)            | 8.75%        |           
+| Anvil                          | 7.5%        |
+| Wolf armor       | 6.25%         |
+| Enchanted diamond armor       | 5% each piece (20% total)      |
+| Netherite upgrade smithing template    | 3.75%       |
+| Armor trim (uncommon) | 1.25% each (16.5% total) |
+| Armor trim (rare) |  0.5% each (2% total) |
+| Rare gift       | 0.5%       |
+
+- Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
+- Rare armor trims: Eye, Spire, Vex, Ward
+- Rare gift options: elytra, silence armor trim
+</details>
+
 <details>
 <summary>Leatherworker</summary>
 
@@ -65,6 +104,25 @@ _Last updated July 15, 2025._
 
 ### 1.21.5
 _Last updated July 16, 2025._
+<details> 
+<summary>Armorer</summary>
+
+| Gift                | Chance                |               
+|---------------------|-----------------------|
+| Enchanted chainmail armor     | 8.75% each piece (35% total)       | 
+| Block of iron (1-4)            | 8.75%        |           
+| Anvil                          | 7.5%        |
+| Wolf armor       | 6.25%         |
+| Enchanted diamond armor       | 5% each piece (20% total)      |
+| Netherite upgrade smithing template    | 3.75%       |
+| Armor trim (uncommon) | 1.25% each (16.5% total) |
+| Armor trim (rare) |  0.5% each (2% total) |
+| Rare gift       | 0.5%       |
+
+- Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
+- Rare armor trims: Eye, Spire, Vex, Ward
+- Rare gift options: elytra, silence armor trim
+</details>
 
 <details>
 <summary>Librarian</summary>
@@ -74,10 +132,10 @@ _Last updated July 16, 2025._
 | Enchanted book      | 50%  |
 | Book (4-8)          | 11%  |
 | Name tag (1-4)      | 11%  |
-| Uncommon music disc  | 15%   |
 | Clock               | 5%   |
 | Book and quill      | 5%   |
 | Disc fragment       | 2.50%   |
+| Uncommon music disc  | 1% each   |
 | Rare gift            | 0.5%   |
 
 - Enchanted books come in three types: mending book, low-level randomly enchanted book and high-level randomly enchanted book
@@ -88,20 +146,20 @@ _Last updated July 16, 2025._
 
 
 ### 1.21.2-1.21.4
-_Last updated December 7, 2024._
+_Last updated July 16, 2024._
 <details> 
 <summary>Armorer</summary>
 
 | Gift                | Chance                |               
 |---------------------|-----------------------|
-| Enchanted chainmail armor     | 7.5% each piece       | 
-| Block of iron (1-4)            | 7.5%        |           
-| Anvil                          | 5%        |
-| Enchanted diamond armor       | 5% each piece         |
-| Wolf armor       | 5%         |
-| Netherite upgrade smithing template    | 2%       |
-| Armor trim (uncommon) | 2% each |
-| Armor trim (rare) |  1% each |
+| Enchanted chainmail armor     | 8.75% each piece (35% total)       | 
+| Block of iron (1-4)            | 8.75%        |           
+| Anvil                          | 7.5%        |
+| Wolf armor       | 6.25%         |
+| Enchanted diamond armor       | 5% each piece (20% total)      |
+| Netherite upgrade smithing template    | 3.75%       |
+| Armor trim (uncommon) | 1.25% each (16.5% total) |
+| Armor trim (rare) |  0.5% each (2% total) |
 | Rare gift       | 0.5%       |
 
 - Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
