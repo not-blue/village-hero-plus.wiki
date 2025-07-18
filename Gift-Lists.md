@@ -82,6 +82,29 @@ _Last updated July 16, 2025._
 
 </details>
 
+<details> 
+<summary>Farmer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cocoa beans (4)       | 10%  | 
+| Pumpkin seeds (4)     | 10%  |  
+| Bread (8-16)          | 10%  | 
+| Apple (4-8)           | 10%  | 
+| Beetroot seeds (8-16) | 10%  |           
+| Melon seeds (4)       | 10%  | 
+| Cookie (8-16)         | 7.5% |
+| Pumpkin pie (4-8)     | 7.5% |
+| Honey bottle (1-4)    | 5%     |
+| Golden carrot (1-8)   | 5%     |
+| Cake                  | 5%     |
+| Honeycomb         | 5%   |
+| Glistering melon slice (1-4) | 2.5%   |
+| Golden apple (1-4)    | 2%   |
+| Enchanted golden apple | 0.5%   |
+
+</details>
+
 <details>
 <summary>Librarian</summary>
 
@@ -182,6 +205,29 @@ _Last updated July 15, 2025._
 | Dragon breath (4)          | 2%   |
 | Dried ghast | 1% |
 | Ancient debris             | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Farmer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cocoa beans (4)       | 10%  | 
+| Pumpkin seeds (4)     | 10%  |  
+| Bread (8-16)          | 10%  | 
+| Apple (4-8)           | 10%  | 
+| Beetroot seeds (8-16) | 10%  |           
+| Melon seeds (4)       | 10%  | 
+| Cookie (8-16)         | 7.5% |
+| Pumpkin pie (4-8)     | 7.5% |
+| Honey bottle (1-4)    | 5%     |
+| Golden carrot (1-8)   | 5%     |
+| Cake                  | 5%     |
+| Honeycomb         | 5%   |
+| Glistering melon slice (1-4) | 2.5%   |
+| Golden apple (1-4)    | 2%   |
+| Enchanted golden apple | 0.5%   |
 
 </details>
 
@@ -304,6 +350,29 @@ _Last updated July 16, 2025._
 | Breeze rod (2-4)           | 2.5%   |
 | Dragon breath (4)          | 2%   |
 | Ancient debris             | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Farmer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cocoa beans (4)       | 10%  | 
+| Pumpkin seeds (4)     | 10%  |  
+| Bread (8-16)          | 10%  | 
+| Apple (4-8)           | 10%  | 
+| Beetroot seeds (8-16) | 10%  |           
+| Melon seeds (4)       | 10%  | 
+| Cookie (8-16)         | 7.5% |
+| Pumpkin pie (4-8)     | 7.5% |
+| Honey bottle (1-4)    | 5%     |
+| Golden carrot (1-8)   | 5%     |
+| Cake                  | 5%     |
+| Honeycomb         | 5%   |
+| Glistering melon slice (1-4) | 2.5%   |
+| Golden apple (1-4)    | 2%   |
+| Enchanted golden apple | 0.5%   |
 
 </details>
 
