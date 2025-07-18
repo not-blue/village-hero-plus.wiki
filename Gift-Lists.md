@@ -127,6 +127,23 @@ _Last updated July 16, 2025._
 
 </details>
 
+<details> 
+<summary>Fletcher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Firework rocket (8-16) | 15%  |
+| Arrow (8-16)  | 15% |
+| Flint (4-8)			| 15% |
+| Target (1-4)             | 11.5%  | 
+| Enchanted crossbow     | 2.5% | 
+| Enchanted bow          | 2.5% |
+| Tipped arrows (4-8)  | 2% each type  | 
+| Arrow of Luck (8)      | 0.5% |
+
+- Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
+</details>
+
 <details>
 <summary>Librarian</summary>
 
@@ -273,6 +290,23 @@ _Last updated July 15, 2025._
 | Nautilus shell (1-4)      | 2%     |
 | Damaged trident           | 0.5%   |
 
+</details>
+
+<details> 
+<summary>Fletcher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Firework rocket (8-16) | 15%  |
+| Arrow (8-16)  | 15% |
+| Flint (4-8)			| 15% |
+| Target (1-4)             | 11.5%  | 
+| Enchanted crossbow     | 2.5% | 
+| Enchanted bow          | 2.5% |
+| Tipped arrows (4-8)  | 2% each type  | 
+| Arrow of Luck (8)      | 0.5% |
+
+- Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
 </details>
 
 <details>
@@ -440,6 +474,23 @@ _Last updated July 16, 2025._
 | Nautilus shell (1-4)      | 2%     |
 | Damaged trident           | 0.5%   |
 
+</details>
+
+<details> 
+<summary>Fletcher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Firework rocket (8-16) | 15%  |
+| Arrow (8-16)  | 15% |
+| Flint (4-8)			| 15% |
+| Target (1-4)             | 11.5%  | 
+| Enchanted crossbow     | 2.5% | 
+| Enchanted bow          | 2.5% |
+| Tipped arrows (4-8)  | 2% each type  | 
+| Arrow of Luck (8)      | 0.5% |
+
+- Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
 </details>
 
 <details>
