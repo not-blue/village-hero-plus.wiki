@@ -58,6 +58,30 @@ _Last updated July 16, 2025._
 
 </details>
 
+<details> 
+<summary>Cleric</summary>
+
+| Gift                       | Chance |
+|----------------------------|--------|
+| Nether wart (8-16)         | 12.5%  |
+| Lapis Lazuli (4-8)         | 12.5%  |
+| Redstone dust (16-32)      | 12.5%  |
+| Bottle O' Enchanting (1-4) | 12.5%  |
+| Glass bottle (4-8)         | 12.5%  |
+| Glowstone dust (8-16)      | 7.5%   |
+| Ender pearl (4-8)          | 5%   |
+| Magma cream (1-8)          | 5%   |
+| Phantom membrane (1-4)     | 5%   |
+| Redstone block (4-8)       | 5%   |
+| Ghast tear (4)             | 2.5%   |
+| Blaze rod (2-4)            | 2%   |
+| Breeze rod (2-4)           | 2%   |
+| Dragon breath (4)          | 2%   |
+| Dried ghast | 1% |
+| Ancient debris             | 0.5%   |
+
+</details>
+
 <details>
 <summary>Librarian</summary>
 
@@ -134,6 +158,30 @@ _Last updated July 15, 2025._
 | Recovery compass            | 0.5%       |
 
 - Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
+
+</details>
+
+<details> 
+<summary>Cleric</summary>
+
+| Gift                       | Chance |
+|----------------------------|--------|
+| Nether wart (8-16)         | 12.5%  |
+| Lapis Lazuli (4-8)         | 12.5%  |
+| Redstone dust (16-32)      | 12.5%  |
+| Bottle O' Enchanting (1-4) | 12.5%  |
+| Glass bottle (4-8)         | 12.5%  |
+| Glowstone dust (8-16)      | 7.5%   |
+| Ender pearl (4-8)          | 5%   |
+| Magma cream (1-8)          | 5%   |
+| Phantom membrane (1-4)     | 5%   |
+| Redstone block (4-8)       | 5%   |
+| Ghast tear (4)             | 2.5%   |
+| Blaze rod (2-4)            | 2%   |
+| Breeze rod (2-4)           | 2%   |
+| Dragon breath (4)          | 2%   |
+| Dried ghast | 1% |
+| Ancient debris             | 0.5%   |
 
 </details>
 
@@ -236,6 +284,29 @@ _Last updated July 16, 2025._
 
 </details>
 
+<details> 
+<summary>Cleric</summary>
+
+| Gift                       | Chance |
+|----------------------------|--------|
+| Nether wart (8-16)         | 12.5%  |
+| Lapis Lazuli (4-8)         | 12.5%  |
+| Redstone dust (16-32)      | 12.5%  |
+| Bottle O' Enchanting (1-4) | 12.5%  |
+| Glass bottle (4-8)         | 12.5%  |
+| Glowstone dust (8-16)      | 7.5%   |
+| Ender pearl (4-8)          | 5%   |
+| Magma cream (1-8)          | 5%   |
+| Phantom membrane (1-4)     | 5%   |
+| Redstone block (4-8)       | 5%   |
+| Blaze rod (2-4)            | 2.5%   |
+| Ghast tear (4)             | 2.5%   |
+| Breeze rod (2-4)           | 2.5%   |
+| Dragon breath (4)          | 2%   |
+| Ancient debris             | 0.5%   |
+
+</details>
+
 <details>
 <summary>Librarian</summary>
 
@@ -333,23 +404,23 @@ The chance of receiving a specific gift changes depending on the biome because s
 <details> 
 <summary>Cleric</summary>
 
-| Gift             | Chance     |               
-|------------------|------------|
-| Nether wart (8-16)         | 12.5%  | 
-| Lapis Lazuli (4-8)         | 12.5%  |  
-| Redstone dust (16-32)      | 12.5%  |  
+| Gift                       | Chance |
+|----------------------------|--------|
+| Nether wart (8-16)         | 12.5%  |
+| Lapis Lazuli (4-8)         | 12.5%  |
+| Redstone dust (16-32)      | 12.5%  |
 | Bottle O' Enchanting (1-4) | 12.5%  |
-| Glass bottle (4-8)         | 12.5%    |           
-| Glowstone dust (8-16)      | 7.5%  |
-| Ender pearl (4-8)          | 5%     |
-| Magma cream (1-8)          | 5%     |
-| Phantom membrane (1-4)     | 5%     |
-| Redstone block (4-8)       | 5%     |
+| Glass bottle (4-8)         | 12.5%  |
+| Glowstone dust (8-16)      | 7.5%   |
+| Ender pearl (4-8)          | 5%   |
+| Magma cream (1-8)          | 5%   |
+| Phantom membrane (1-4)     | 5%   |
+| Redstone block (4-8)       | 5%   |
 | Blaze rod (2-4)            | 2.5%   |
 | Ghast tear (4)             | 2.5%   |
 | Breeze rod (2-4)           | 2.5%   |
 | Dragon breath (4)          | 2%   |
-| Ancient debris (1-4)            | 0.5%   |
+| Ancient debris             | 0.5%   |
 
 </details>
 
