@@ -105,6 +105,28 @@ _Last updated July 16, 2025._
 
 </details>
 
+<details> 
+<summary>Fisher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cooked salmon (8-16)      | 12.5%  | 
+| Cooked cod (8-16)         | 12.5%  |  
+| Ink sac (8-16)            | 12.5%  | 
+| Fishing rod               | 10%  | 
+| Glow ink sac (4-8)        | 10%  |           
+| Bucket of tropical fish   | 7.5% | 
+| Bucket of pufferfish      | 7.5% |
+| Prismarine shard (4-8)    | 7.5% |
+| Prismarine crystals (4-8) | 5%     |
+| Enchanted fishing rod     | 5%   |
+| Turtle scute (1-4)        | 5%     |
+| Sponge (4)                | 2.5%     |
+| Nautilus shell (1-4)      | 2%     |
+| Damaged trident           | 0.5%   |
+
+</details>
+
 <details>
 <summary>Librarian</summary>
 
@@ -228,6 +250,28 @@ _Last updated July 15, 2025._
 | Glistering melon slice (1-4) | 2.5%   |
 | Golden apple (1-4)    | 2%   |
 | Enchanted golden apple | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Fisher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cooked salmon (8-16)      | 12.5%  | 
+| Cooked cod (8-16)         | 12.5%  |  
+| Ink sac (8-16)            | 12.5%  | 
+| Fishing rod               | 10%  | 
+| Glow ink sac (4-8)        | 10%  |           
+| Bucket of tropical fish   | 7.5% | 
+| Bucket of pufferfish      | 7.5% |
+| Prismarine shard (4-8)    | 7.5% |
+| Prismarine crystals (4-8) | 5%     |
+| Enchanted fishing rod     | 5%   |
+| Turtle scute (1-4)        | 5%     |
+| Sponge (4)                | 2.5%     |
+| Nautilus shell (1-4)      | 2%     |
+| Damaged trident           | 0.5%   |
 
 </details>
 
@@ -373,6 +417,28 @@ _Last updated July 16, 2025._
 | Glistering melon slice (1-4) | 2.5%   |
 | Golden apple (1-4)    | 2%   |
 | Enchanted golden apple | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Fisher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cooked salmon (8-16)      | 12.5%  | 
+| Cooked cod (8-16)         | 12.5%  |  
+| Ink sac (8-16)            | 12.5%  | 
+| Fishing rod               | 10%  | 
+| Glow ink sac (4-8)        | 10%  |           
+| Bucket of tropical fish   | 7.5% | 
+| Bucket of pufferfish      | 7.5% |
+| Prismarine shard (4-8)    | 7.5% |
+| Prismarine crystals (4-8) | 5%     |
+| Enchanted fishing rod     | 5%   |
+| Turtle scute (1-4)        | 5%     |
+| Sponge (4)                | 2.5%     |
+| Nautilus shell (1-4)      | 2%     |
+| Damaged trident           | 0.5%   |
 
 </details>
 
