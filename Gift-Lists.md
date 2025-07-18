@@ -145,6 +145,26 @@ _Last updated July 16, 2025._
 </details>
 
 <details>
+<summary>Leatherworker</summary>
+
+| Gift                   | Chance |
+|------------------------|--------|
+| Rabbit hide (4-8)      | 12.5% |
+| Leather (4-8)          | 12.5% |
+| Item frame (4-8)       | 10% |
+| Bundle                 | 7.5%  |
+| Enchanted leather armor        | 7.50% each piece (30% total) |
+| Cauldron               | 5%  |
+| Saddle                 | 5%  |
+| Leather horse armor    | 5%  |
+| Phantom membrane (1-4) | 2%  |
+| Rabbit foot (1-4)      | 2%  |
+| Harness (any color)    | 1% each color (8% total)  |
+| Luck potion            | 0.50%  |
+
+</details>
+
+<details>
 <summary>Librarian</summary>
 
 | Gift                | Chance  |
@@ -314,17 +334,17 @@ _Last updated July 15, 2025._
 
 | Gift                   | Chance |
 |------------------------|--------|
-| Rabbit hide (4-8)      | 12.50% |
-| Leather (4-8)          | 12.50% |
-| Item frame (4-8)       | 10.00% |
-| Bundle                 | 7.50%  |
-| Enchanted leather armor        | 7.50% each piece |
-| Harness (any color)    | 8%  |
-| Cauldron               | 5.00%  |
-| Saddle                 | 5.00%  |
-| Leather horse armor    | 5.00%  |
-| Phantom membrane (1-4) | 2.00%  |
-| Rabbit foot (1-4)      | 2.00%  |
+| Rabbit hide (4-8)      | 12.5% |
+| Leather (4-8)          | 12.5% |
+| Item frame (4-8)       | 10% |
+| Bundle                 | 7.5%  |
+| Enchanted leather armor        | 7.50% each piece (30% total) |
+| Cauldron               | 5%  |
+| Saddle                 | 5%  |
+| Leather horse armor    | 5%  |
+| Phantom membrane (1-4) | 2%  |
+| Rabbit foot (1-4)      | 2%  |
+| Harness (any color)    | 1% each color (8% total)  |
 | Luck potion            | 0.50%  |
 
 </details>
@@ -491,6 +511,25 @@ _Last updated July 16, 2025._
 | Arrow of Luck (8)      | 0.5% |
 
 - Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
+</details>
+
+<details> 
+<summary>Leatherworker</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Rabbit hide (4-8)      | 12.5%  | 
+| Leather (4-8)         | 12.5%  |  
+| Item frame (4-8)            | 12.5%  |
+| Bundle      | 10%     | 
+| Enchanted leather armor   | 7.5% each piece (30% total) | 
+| Cauldron | 7.5% |
+| Saddle    | 5% |
+| Leather horse armor | 5% |
+| Phantom membrane (1-4) | 2.5% |
+| Rabbit foot (1-4) | 2% |
+| Luck potion           | 0.5%   |
+
 </details>
 
 <details>
@@ -681,7 +720,7 @@ The chance of receiving a specific gift changes depending on the biome because s
 | Leather (4-8)         | 12.5%  |  
 | Item frame (4-8)            | 12.5%  |
 | Bundle      | 10%     | 
-| Enchanted leather armor   | 7.5% each piece | 
+| Enchanted leather armor   | 7.5% each piece (30% total) | 
 | Cauldron | 7.5% |
 | Saddle    | 5% |
 | Leather horse armor | 5% |
