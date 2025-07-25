@@ -246,6 +246,29 @@ _Last updated July 24, 2025._
 
 </details>
 
+<details> 
+<summary>Weaponsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Gunpowder     | 15% |         
+| Block of iron (1-4)   | 15%  | 
+| Enchanted iron axe        | 15%   |
+| Enchanted iron sword | 15% |
+| Anvil | 7% |
+| Enchanted shield | 5% |
+| Diamond axe | 5% |
+| Diamond sword | 5% |
+| Enchanted golden axe | 5% |
+| Enchanted golden sword | 5% |
+| Enchanted diamond axe | 2.5% |
+| Enchanted diamond sword | 2.5% |
+| Netherite upgrade smithing template | 2.5% |
+| Mace | 0.5% |
+
+
+</details>
+
 ### 1.21.6
 _Last updated July 24, 2025._
 <details> 
@@ -492,6 +515,28 @@ _Last updated July 24, 2025._
 - Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
 
 </details>
+<details> 
+<summary>Weaponsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Gunpowder     | 15% |         
+| Block of iron (1-4)   | 15%  | 
+| Enchanted iron axe        | 15%   |
+| Enchanted iron sword | 15% |
+| Anvil | 7% |
+| Enchanted shield | 5% |
+| Diamond axe | 5% |
+| Diamond sword | 5% |
+| Enchanted golden axe | 5% |
+| Enchanted golden sword | 5% |
+| Enchanted diamond axe | 2.5% |
+| Enchanted diamond sword | 2.5% |
+| Netherite upgrade smithing template | 2.5% |
+| Mace | 0.5% |
+
+
+</details>
 
 ### 1.21.5
 _Last updated July 24, 2025._
@@ -735,6 +780,28 @@ _Last updated July 24, 2025._
 | Rare gift          | 0.5%   |
 
 - Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
+
+</details>
+
+<details> 
+<summary>Weaponsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Gunpowder     | 15% |         
+| Block of iron (1-4)   | 15%  | 
+| Enchanted iron axe        | 15%   |
+| Enchanted iron sword | 15% |
+| Anvil | 7% |
+| Enchanted shield | 5% |
+| Diamond axe | 5% |
+| Diamond sword | 5% |
+| Enchanted golden axe | 5% |
+| Enchanted golden sword | 5% |
+| Enchanted diamond axe | 2.5% |
+| Enchanted diamond sword | 2.5% |
+| Netherite upgrade smithing template | 2.5% |
+| Mace | 0.5% |
 
 </details>
 
