@@ -4,7 +4,8 @@ Village Hero+ offers players two advancements: Thank You Very Much! and It's Jus
 
 Requirements:
 
-- Defeat a raid and earn Hero of the Village status
+- Defeat a raid 
+- Earn Hero of the Village status
 - Pick up an item thrown by a villager
 
 Note: This advancement will not trigger unless you have actually defeated a raid.
@@ -13,7 +14,8 @@ Note: This advancement will not trigger unless you have actually defeated a raid
 
 Requirements:
 
-- Defeat a raid and earn Hero of the Village status
+- Defeat a raid 
+- Earn Hero of the Village status
 - Pick up a [rare or epic item](https://minecraft.wiki/w/Rarity) thrown by a villager
 
-Note: Each villager has a 0.5% chance of giving a rare or epic item whenever it gives a gift. 
+Note: Each employed villager has a 0.5% chance of giving a rare or epic item whenever it gives a gift. 
