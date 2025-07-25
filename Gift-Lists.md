@@ -1,4 +1,4 @@
-### 1.21.7+
+### 1.21.7-1.21.8
 _Last updated July 16, 2025._
 <details> 
 <summary>Armorer</summary>
