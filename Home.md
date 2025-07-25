@@ -15,7 +15,7 @@ Some notes:
 
 ## Download and installation
 
-Village Hero+ is available as a data pack for all Minecraft versions from 1.19-1.21.4. It is also packaged as a mod for use with Forge, Neoforge, Fabric and Quilt. You can choose your desire version and mod loader on the [official download page on Modrinth](https://modrinth.com/datapack/village-hero-plus/versions).
+Village Hero+ is available as a data pack for all Minecraft versions from 1.19-1.21.8. It is also packaged as a mod for use with Forge, Neoforge, Fabric and Quilt. You can choose your desire version and mod loader on the [official download page on Modrinth](https://modrinth.com/datapack/village-hero-plus/versions).
 
 **Note: Village Hero+ is exclusively available for download via <a href="https://modrinth.com/datapack/village-hero-plus">Modrinth</a>. I cannot vouch for the safety of any version of this data pack downloaded from sites like 9Minecraft**. 
 
