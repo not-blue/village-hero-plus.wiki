@@ -230,6 +230,22 @@ _Last updated July 24, 2025._
 - Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
 </details>
 
+<details> 
+<summary>Toolsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Enchanted iron tool      | 10% each |
+| Iron block (1-4) | 10% | 
+| Enchanted gold tool | 7.5% each |           
+| Enchanted diamond tool   | 4% each | 
+| Netherite upgrade   | 4.5%       |
+| Rare gift          | 0.5%   |
+
+- Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
+
+</details>
+
 ### 1.21.6
 _Last updated July 24, 2025._
 <details> 
@@ -461,6 +477,22 @@ _Last updated July 24, 2025._
 - Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
 </details>
 
+<details> 
+<summary>Toolsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Enchanted iron tool      | 10% each |
+| Iron block (1-4) | 10% | 
+| Enchanted gold tool | 7.5% each |           
+| Enchanted diamond tool   | 4% each | 
+| Netherite upgrade   | 4.5%       |
+| Rare gift          | 0.5%   |
+
+- Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
+
+</details>
+
 ### 1.21.5
 _Last updated July 24, 2025._
 <details> 
@@ -688,6 +720,22 @@ _Last updated July 24, 2025._
 - Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
 - Uncommon banner patterns: Creeper Charge, Snout 
 - Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
+</details>
+
+<details> 
+<summary>Toolsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Enchanted iron tool      | 10% each |
+| Iron block (1-4) | 10% | 
+| Enchanted gold tool | 7.5% each |           
+| Enchanted diamond tool   | 4% each | 
+| Netherite upgrade   | 4.5%       |
+| Rare gift          | 0.5%   |
+
+- Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
+
 </details>
 
 ### 1.21.4
