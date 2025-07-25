@@ -539,7 +539,9 @@ _Last updated July 24, 2025._
 
 
 </details>
+
 ---
+
 ### 1.21.5
 _Last updated July 24, 2025._
 <details> 
@@ -806,7 +808,9 @@ _Last updated July 24, 2025._
 | Mace | 0.5% |
 
 </details>
+
 ---
+
 ### 1.21.4
 _Last updated July 24, 2025._
 <details> 
@@ -1105,6 +1109,7 @@ The chance of receiving a specific gift changes depending on the biome because s
 </details>
 
 ---
+
 ### 1.21.2-1.21.3
 _Last updated July 16, 2024._
 <details> 
