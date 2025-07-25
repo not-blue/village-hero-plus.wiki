@@ -183,6 +183,32 @@ _Last updated July 16, 2025._
 - Rare gift options: Creator, Lava Chicken, Otherside, Pigstep music discs
 
 </details>
+<details> 
+<summary>Mason</summary>
+
+| Gift | Chance |
+| ---- | ---- |
+| Chiseled stone bricks | 4% |
+| Chiseled deepslate | 4% |
+| Chiseled red sandstone | 4% |
+| Chiseled sandstone | 4% |
+| Dripstone | 4% |
+| Chiseled nether bricks | 3% |
+| Chiseled polished blackstone | 3% |
+| Chiseled tuff | 3% |
+| Chiseled tuff bricks | 3% |
+| Smooth red sandstone | 3% |
+| Smooth sandstone | 3% |
+| Polished basalt | 3% |
+| Smooth basalt | 3% |
+| Calcite | 3% |
+| Glazed terracotta | 3% each |
+| Gilded blackstone | 2.5% |
+| Rare gift | 0.5% |
+
+- All blocks are stacks of eight
+- Rare gift options: Purpur block, end stone
+</details>
 
 ### 1.21.6
 _Last updated July 15, 2025._
@@ -368,6 +394,32 @@ _Last updated July 15, 2025._
 - Rare gift options: Creator, Otherside, Pigstep music discs
 
 </details>
+<details> 
+<summary>Mason</summary>
+
+| Gift | Chance |
+| ---- | ---- |
+| Chiseled stone bricks | 4% |
+| Chiseled deepslate | 4% |
+| Chiseled red sandstone | 4% |
+| Chiseled sandstone | 4% |
+| Dripstone | 4% |
+| Chiseled nether bricks | 3% |
+| Chiseled polished blackstone | 3% |
+| Chiseled tuff | 3% |
+| Chiseled tuff bricks | 3% |
+| Smooth red sandstone | 3% |
+| Smooth sandstone | 3% |
+| Polished basalt | 3% |
+| Smooth basalt | 3% |
+| Calcite | 3% |
+| Glazed terracotta | 3% each |
+| Gilded blackstone | 2.5% |
+| Rare gift | 0.5% |
+
+- All blocks are stacks of eight
+- Rare gift options: Purpur block, end stone
+</details>
 
 ### 1.21.5
 _Last updated July 16, 2025._
@@ -550,6 +602,32 @@ _Last updated July 16, 2025._
 - Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Wait, Ward
 - Rare gift options: Creator, Otherside, Pigstep music discs
 
+</details>
+<details> 
+<summary>Mason</summary>
+
+| Gift | Chance |
+| ---- | ---- |
+| Chiseled stone bricks | 4% |
+| Chiseled deepslate | 4% |
+| Chiseled red sandstone | 4% |
+| Chiseled sandstone | 4% |
+| Dripstone | 4% |
+| Chiseled nether bricks | 3% |
+| Chiseled polished blackstone | 3% |
+| Chiseled tuff | 3% |
+| Chiseled tuff bricks | 3% |
+| Smooth red sandstone | 3% |
+| Smooth sandstone | 3% |
+| Polished basalt | 3% |
+| Smooth basalt | 3% |
+| Calcite | 3% |
+| Glazed terracotta | 3% each |
+| Gilded blackstone | 2.5% |
+| Rare gift | 0.5% |
+
+- All blocks are stacks of eight
+- Rare gift options: Purpur block, end stone
 </details>
 
 
