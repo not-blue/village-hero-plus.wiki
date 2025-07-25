@@ -1,5 +1,5 @@
 ### 1.21.7-1.21.8
-_Last updated July 16, 2025._
+_Last updated July 24, 2025._
 <details> 
 <summary>Armorer</summary>
 
@@ -186,23 +186,26 @@ _Last updated July 16, 2025._
 <details> 
 <summary>Mason</summary>
 
-| Gift | Chance |
-| ---- | ---- |
-| Chiseled stone bricks | 4% |
-| Chiseled deepslate | 4% |
-| Chiseled red sandstone | 4% |
-| Chiseled sandstone | 4% |
-| Dripstone | 4% |
-| Chiseled nether bricks | 3% |
-| Chiseled polished blackstone | 3% |
-| Chiseled tuff | 3% |
-| Chiseled tuff bricks | 3% |
-| Smooth red sandstone | 3% |
-| Smooth sandstone | 3% |
-| Polished basalt | 3% |
-| Smooth basalt | 3% |
-| Calcite | 3% |
+| Gift                          | Chance |
+|-------------------------------|--------|
+| Chiseled stone bricks         | 3.00%  |
+| Chiseled deepslate            | 3.00%  |
+| Chiseled red sandstone        | 3.00%  |
+| Chiseled sandstone            | 3.00%  |
+| Resin bricks (block)             | 3.00%  |
+| Chiseled resin bricks         | 3.00%  |
+| Dripstone block               | 3.00%  |
+| Chiseled tuff                 | 3.00%  |
+| Chiseled tuff bricks          | 3.00%  |
 | Glazed terracotta | 3% each |
+| Chiseled nether bricks        | 2.75%  |
+| Chiseled polished blackstone  | 2.75%  |
+| Chiseled quartz block         | 2.75%  |
+| Smooth red sandstone          | 2.75%  |
+| Smooth sandstone              | 2.75%  |
+| Smooth basalt                 | 2.75%  |
+| Polished basalt               | 2.75%  |
+| Calcite                       | 2.75%  |
 | Gilded blackstone | 2.5% |
 | Rare gift | 0.5% |
 
@@ -210,8 +213,25 @@ _Last updated July 16, 2025._
 - Rare gift options: Purpur block, end stone
 </details>
 
+<details>
+<summary>Shepherd</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Dyed wool (8-16)      | 7% each color | 
+| Goat horn           | 4.5%   |
+| Common banner pattern | 4% each pattern |
+| Uncommon banner pattern | 1% each pattern |
+| Rare gift | 0.5% |
+
+- Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
+- Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
+- Uncommon banner patterns: Creeper Charge, Snout 
+- Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
+</details>
+
 ### 1.21.6
-_Last updated July 15, 2025._
+_Last updated July 24, 2025._
 <details> 
 <summary>Armorer</summary>
 
@@ -397,23 +417,26 @@ _Last updated July 15, 2025._
 <details> 
 <summary>Mason</summary>
 
-| Gift | Chance |
-| ---- | ---- |
-| Chiseled stone bricks | 4% |
-| Chiseled deepslate | 4% |
-| Chiseled red sandstone | 4% |
-| Chiseled sandstone | 4% |
-| Dripstone | 4% |
-| Chiseled nether bricks | 3% |
-| Chiseled polished blackstone | 3% |
-| Chiseled tuff | 3% |
-| Chiseled tuff bricks | 3% |
-| Smooth red sandstone | 3% |
-| Smooth sandstone | 3% |
-| Polished basalt | 3% |
-| Smooth basalt | 3% |
-| Calcite | 3% |
+| Gift                          | Chance |
+|-------------------------------|--------|
+| Chiseled stone bricks         | 3.00%  |
+| Chiseled deepslate            | 3.00%  |
+| Chiseled red sandstone        | 3.00%  |
+| Chiseled sandstone            | 3.00%  |
+| Resin bricks (block)             | 3.00%  |
+| Chiseled resin bricks         | 3.00%  |
+| Dripstone block               | 3.00%  |
+| Chiseled tuff                 | 3.00%  |
+| Chiseled tuff bricks          | 3.00%  |
 | Glazed terracotta | 3% each |
+| Chiseled nether bricks        | 2.75%  |
+| Chiseled polished blackstone  | 2.75%  |
+| Chiseled quartz block         | 2.75%  |
+| Smooth red sandstone          | 2.75%  |
+| Smooth sandstone              | 2.75%  |
+| Smooth basalt                 | 2.75%  |
+| Polished basalt               | 2.75%  |
+| Calcite                       | 2.75%  |
 | Gilded blackstone | 2.5% |
 | Rare gift | 0.5% |
 
@@ -421,8 +444,25 @@ _Last updated July 15, 2025._
 - Rare gift options: Purpur block, end stone
 </details>
 
+<details>
+<summary>Shepherd</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Dyed wool (8-16)      | 7% each color | 
+| Goat horn           | 4.5%   |
+| Common banner pattern | 4% each pattern |
+| Uncommon banner pattern | 1% each pattern |
+| Rare gift | 0.5% |
+
+- Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
+- Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
+- Uncommon banner patterns: Creeper Charge, Snout 
+- Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
+</details>
+
 ### 1.21.5
-_Last updated July 16, 2025._
+_Last updated July 24, 2025._
 <details> 
 <summary>Armorer</summary>
 
@@ -606,23 +646,26 @@ _Last updated July 16, 2025._
 <details> 
 <summary>Mason</summary>
 
-| Gift | Chance |
-| ---- | ---- |
-| Chiseled stone bricks | 4% |
-| Chiseled deepslate | 4% |
-| Chiseled red sandstone | 4% |
-| Chiseled sandstone | 4% |
-| Dripstone | 4% |
-| Chiseled nether bricks | 3% |
-| Chiseled polished blackstone | 3% |
-| Chiseled tuff | 3% |
-| Chiseled tuff bricks | 3% |
-| Smooth red sandstone | 3% |
-| Smooth sandstone | 3% |
-| Polished basalt | 3% |
-| Smooth basalt | 3% |
-| Calcite | 3% |
+| Gift                          | Chance |
+|-------------------------------|--------|
+| Chiseled stone bricks         | 3.00%  |
+| Chiseled deepslate            | 3.00%  |
+| Chiseled red sandstone        | 3.00%  |
+| Chiseled sandstone            | 3.00%  |
+| Resin bricks (block)             | 3.00%  |
+| Chiseled resin bricks         | 3.00%  |
+| Dripstone block               | 3.00%  |
+| Chiseled tuff                 | 3.00%  |
+| Chiseled tuff bricks          | 3.00%  |
 | Glazed terracotta | 3% each |
+| Chiseled nether bricks        | 2.75%  |
+| Chiseled polished blackstone  | 2.75%  |
+| Chiseled quartz block         | 2.75%  |
+| Smooth red sandstone          | 2.75%  |
+| Smooth sandstone              | 2.75%  |
+| Smooth basalt                 | 2.75%  |
+| Polished basalt               | 2.75%  |
+| Calcite                       | 2.75%  |
 | Gilded blackstone | 2.5% |
 | Rare gift | 0.5% |
 
@@ -630,8 +673,322 @@ _Last updated July 16, 2025._
 - Rare gift options: Purpur block, end stone
 </details>
 
+<details>
+<summary>Shepherd</summary>
 
-### 1.21.2-1.21.4
+| Gift             | Chance     |               
+|------------------|------------|
+| Dyed wool (8-16)      | 7% each color | 
+| Goat horn           | 4.5%   |
+| Common banner pattern | 4% each pattern |
+| Uncommon banner pattern | 1% each pattern |
+| Rare gift | 0.5% |
+
+- Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
+- Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
+- Uncommon banner patterns: Creeper Charge, Snout 
+- Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
+</details>
+
+### 1.21.4
+_Last updated July 24, 2025._
+<details> 
+<summary>Armorer</summary>
+
+| Gift                | Chance                |               
+|---------------------|-----------------------|
+| Enchanted chainmail armor     | 8.75% each piece (35% total)       | 
+| Block of iron (1-4)            | 8.75%        |           
+| Anvil                          | 7.5%        |
+| Wolf armor       | 6.25%         |
+| Enchanted diamond armor       | 5% each piece (20% total)      |
+| Netherite upgrade smithing template    | 3.75%       |
+| Armor trim (uncommon) | 1.25% each (16.5% total) |
+| Armor trim (rare) |  0.5% each (2% total) |
+| Rare gift       | 0.5%       |
+
+- Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
+- Rare armor trims: Eye, Spire, Vex, Ward
+- Rare gift options: elytra, silence armor trim
+</details>
+
+<details> 
+<summary>Baby</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Poppy
+- Dandelion
+- Stick
+- Potato
+- Totem of undying (rare gift)
+
+</details>
+
+<details> 
+<summary>Butcher</summary>
+
+| Gift            | Chance     |               
+|-----------------|------------|
+| Cooked meats (4-8)          | 12.5% each type (62.5% total)      |
+| Rabbit stew     | 10%        | 
+| Feathers (4-8) | 10% | 
+| Sweet berries (1-4)  | 5%         |
+| Rabbit hide (1-4)    | 5%         |
+| Bone block (1-4) | 5% |
+| Rabbit foot (1-4) | 2% |
+| Luck potion     | 0.5%       |
+
+- Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
+</details>
+
+<details> 
+<summary>Cartographer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Empty map (1-4)       | 25%        | 
+| Compass               | 20%        | 
+| Item frame (1-4)      | 20%        |  
+| Glow item frame (1-4) | 15%        |  
+| Spyglass              | 5%        |           
+| Lodestone (1-4)      | 5%        |
+| Surface exploration map      | 2% each        |
+| Ancient City map | 1.5% |
+| Recovery compass            | 0.5%       |
+
+- Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
+
+</details>
+
+<details> 
+<summary>Cleric</summary>
+
+| Gift                       | Chance |
+|----------------------------|--------|
+| Nether wart (8-16)         | 12.5%  |
+| Lapis Lazuli (4-8)         | 12.5%  |
+| Redstone dust (16-32)      | 12.5%  |
+| Bottle O' Enchanting (1-4) | 12.5%  |
+| Glass bottle (4-8)         | 12.5%  |
+| Glowstone dust (8-16)      | 7.5%   |
+| Ender pearl (4-8)          | 5%   |
+| Magma cream (1-8)          | 5%   |
+| Phantom membrane (1-4)     | 5%   |
+| Redstone block (4-8)       | 5%   |
+| Blaze rod (2-4)            | 2.5%   |
+| Ghast tear (4)             | 2.5%   |
+| Breeze rod (2-4)           | 2.5%   |
+| Dragon breath (4)          | 2%   |
+| Ancient debris             | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Farmer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cocoa beans (4)       | 10%  | 
+| Pumpkin seeds (4)     | 10%  |  
+| Bread (8-16)          | 10%  | 
+| Apple (4-8)           | 10%  | 
+| Beetroot seeds (8-16) | 10%  |           
+| Melon seeds (4)       | 10%  | 
+| Cookie (8-16)         | 7.5% |
+| Pumpkin pie (4-8)     | 7.5% |
+| Honey bottle (1-4)    | 5%     |
+| Golden carrot (1-8)   | 5%     |
+| Cake                  | 5%     |
+| Honeycomb         | 5%   |
+| Glistering melon slice (1-4) | 2.5%   |
+| Golden apple (1-4)    | 2%   |
+| Enchanted golden apple | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Fisher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cooked salmon (8-16)      | 12.5%  | 
+| Cooked cod (8-16)         | 12.5%  |  
+| Ink sac (8-16)            | 12.5%  | 
+| Fishing rod               | 10%  | 
+| Glow ink sac (4-8)        | 10%  |           
+| Bucket of tropical fish   | 7.5% | 
+| Bucket of pufferfish      | 7.5% |
+| Prismarine shard (4-8)    | 7.5% |
+| Prismarine crystals (4-8) | 5%     |
+| Enchanted fishing rod     | 5%   |
+| Turtle scute (1-4)        | 5%     |
+| Sponge (4)                | 2.5%     |
+| Nautilus shell (1-4)      | 2%     |
+| Damaged trident           | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Fletcher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Firework rocket (8-16) | 15%  |
+| Arrow (8-16)  | 15% |
+| Flint (4-8)			| 15% |
+| Target (1-4)             | 11.5%  | 
+| Enchanted crossbow     | 2.5% | 
+| Enchanted bow          | 2.5% |
+| Tipped arrows (4-8)  | 2% each type  | 
+| Arrow of Luck (8)      | 0.5% |
+
+- Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
+</details>
+
+<details> 
+<summary>Leatherworker</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Rabbit hide (4-8)      | 12.5%  | 
+| Leather (4-8)         | 12.5%  |  
+| Item frame (4-8)            | 12.5%  |
+| Bundle      | 10%     | 
+| Enchanted leather armor   | 7.5% each piece (30% total) | 
+| Cauldron | 7.5% |
+| Saddle    | 5% |
+| Leather horse armor | 5% |
+| Phantom membrane (1-4) | 2.5% |
+| Rabbit foot (1-4) | 2% |
+| Luck potion           | 0.5%   |
+
+</details>
+
+<details>
+<summary>Librarian</summary>
+
+| Gift                | Chance  |
+|---------------------|---------|
+| Enchanted book      | 50%  |
+| Book (4-8)          | 11%  |
+| Name tag (1-4)      | 11%  |
+| Uncommon music disc  | 15%   |
+| Clock               | 5%   |
+| Book and quill      | 5%   |
+| Disc fragment       | 2.50%   |
+| Rare gift            | 0.5%   |
+
+- Enchanted books come in three types: mending book, low-level randomly enchanted book and high-level randomly enchanted book
+- Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Wait, Ward
+- Rare gift options: Creator, Otherside, Pigstep music discs
+
+</details>
+
+<details> 
+<summary>Mason</summary>
+
+| Gift                          | Chance |
+|-------------------------------|--------|
+| Chiseled stone bricks         | 3.00%  |
+| Chiseled deepslate            | 3.00%  |
+| Chiseled red sandstone        | 3.00%  |
+| Chiseled sandstone            | 3.00%  |
+| Resin bricks (block)             | 3.00%  |
+| Chiseled resin bricks         | 3.00%  |
+| Dripstone block               | 3.00%  |
+| Chiseled tuff                 | 3.00%  |
+| Chiseled tuff bricks          | 3.00%  |
+| Glazed terracotta | 3% each |
+| Chiseled nether bricks        | 2.75%  |
+| Chiseled polished blackstone  | 2.75%  |
+| Chiseled quartz block         | 2.75%  |
+| Smooth red sandstone          | 2.75%  |
+| Smooth sandstone              | 2.75%  |
+| Smooth basalt                 | 2.75%  |
+| Polished basalt               | 2.75%  |
+| Calcite                       | 2.75%  |
+| Gilded blackstone | 2.5% |
+| Rare gift | 0.5% |
+
+- All blocks are stacks of eight
+- Rare gift options: Purpur block, end stone
+</details>
+
+<details>
+<summary>Shepherd</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Dyed wool (8-16)      | 7% each color | 
+| Goat horn           | 4.5%   |
+| Common banner pattern | 4% each pattern |
+| Uncommon banner pattern | 1% each pattern |
+| Rare gift | 0.5% |
+
+- Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
+- Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
+- Uncommon banner patterns: Creeper Charge, Snout 
+- Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
+</details>
+
+<details> 
+<summary>Toolsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Enchanted iron tool      | 10% each |
+| Iron block (1-4) | 10% | 
+| Enchanted gold tool | 7.5% each |           
+| Enchanted diamond tool   | 4% each | 
+| Netherite upgrade   | 4.5%       |
+| Rare gift          | 0.5%   |
+
+- Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
+
+</details>
+
+<details> 
+<summary>Unemployed villager</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Mushroom stew
+- Beetroot soup
+- Glass bottle
+- Piece of paper
+- Emerald (rare gift)
+
+</details>
+
+<details> 
+<summary>Weaponsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Gunpowder     | 15% |         
+| Block of iron (1-4)   | 15%  | 
+| Enchanted iron axe        | 15%   |
+| Enchanted iron sword | 15% |
+| Anvil | 7% |
+| Enchanted shield | 5% |
+| Diamond axe | 5% |
+| Diamond sword | 5% |
+| Enchanted golden axe | 5% |
+| Enchanted golden sword | 5% |
+| Enchanted diamond axe | 2.5% |
+| Enchanted diamond sword | 2.5% |
+| Netherite upgrade smithing template | 2.5% |
+| Mace | 0.5% |
+
+
+</details>
+
+
+### 1.21.2-1.21.3
 _Last updated July 16, 2024._
 <details> 
 <summary>Armorer</summary>
