@@ -40,6 +40,20 @@ _Last updated July 24, 2025._
 </details>
 
 <details> 
+<summary>Baby</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Poppy
+- Dandelion
+- Stick
+- Potato
+- Totem of undying (rare gift)
+
+</details>
+
+<details> 
 <summary>Cartographer</summary>
 
 | Gift             | Chance     |               
@@ -247,6 +261,20 @@ _Last updated July 24, 2025._
 </details>
 
 <details> 
+<summary>Unemployed villager</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Mushroom stew
+- Beetroot soup
+- Glass bottle
+- Piece of paper
+- Emerald (rare gift)
+
+</details>
+
+<details> 
 <summary>Weaponsmith</summary>
 
 | Gift             | Chance     |               
@@ -308,6 +336,20 @@ _Last updated July 24, 2025._
 | Luck potion     | 0.5%       |
 
 - Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
+</details>
+
+<details> 
+<summary>Baby</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Poppy
+- Dandelion
+- Stick
+- Potato
+- Totem of undying (rare gift)
 
 </details>
 
@@ -517,6 +559,21 @@ _Last updated July 24, 2025._
 - Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
 
 </details>
+
+<details> 
+<summary>Unemployed villager</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Mushroom stew
+- Beetroot soup
+- Glass bottle
+- Piece of paper
+- Emerald (rare gift)
+
+</details>
+
 <details> 
 <summary>Weaponsmith</summary>
 
@@ -579,6 +636,20 @@ _Last updated July 24, 2025._
 | Luck potion     | 0.5%       |
 
 - Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
+</details>
+
+<details> 
+<summary>Baby</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Poppy
+- Dandelion
+- Stick
+- Potato
+- Totem of undying (rare gift)
 
 </details>
 
@@ -784,6 +855,20 @@ _Last updated July 24, 2025._
 | Rare gift          | 0.5%   |
 
 - Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
+
+</details>
+
+<details> 
+<summary>Unemployed villager</summary>
+
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
+
+**Gift list - all biomes**
+- Mushroom stew
+- Beetroot soup
+- Glass bottle
+- Piece of paper
+- Emerald (rare gift)
 
 </details>
 
